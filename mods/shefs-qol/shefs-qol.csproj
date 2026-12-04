@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Client\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(LocalExileDir)Modules\Core\NPC\Vendors\Vendors.csproj" Private="false" />
+    <None Update="icon.png" Condition="Exists('icon.png')" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

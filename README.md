@@ -38,6 +38,14 @@ Each mod is released on its own, from the tag `<id>-v<version>` (for example `gm
 `<id>-<version>.zip`: the folder that goes into `Mods/Binaries/<id>/`. The release notes say which LocalExile versions it
 works with. The maintainers publish the releases of the mods in this repository.
 
+## shefskii's Mods
+
+| Mod | What it does |
+|---|---|
+| [shefs-qol](mods/shefs-qol/) | Personal QoL tweaks: low-level Headhunter / chase / levelling uniques, all classes starting at Scion on the passive tree (new characters), all-class Act 1–10 vendor skill & support gems, and cheap low-scaling / flat gold passive respecs and vendor/Faustus gambling |
+| [headhunterqol](mods/headhunterqol/) | Pinned Headhunter buff & scrollable `Alt+H` stolen-buff panel with timers and hover descriptions (LECE), plus `/hh` chat fallback |
+| [deathrecap](mods/deathrecap/) | Path of Exile 2–style Death Summary panel (`Alt+D` with LECE) and `/recap` chat fallback: damage taken & mitigated by type with paired DoTs, numbered scrollable attackers, and active ailments/debuffs |
+
 ## Mods
 
 | Mod | What it does |

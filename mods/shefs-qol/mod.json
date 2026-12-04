@@ -1,0 +1,44 @@
+{
+  "id": "shefs-qol",
+  "name": "shef's QoL",
+  "description": "Personal QoL tweaks: Headhunter, chase & levelling uniques at level 1, all classes starting at Scion on the passive tree (new characters), all-class starter & quest skill/support gems at Act 1-10 vendors, and cheap flat/low-scaling gold passive respecs and vendor/Faustus gambling. Configurable via Mod Options, data/mods/shefs-qol.json, or /shefsqol.",
+  "author": "shefskii",
+  "version": "1.0.0",
+  "compatibleClientVersions": [
+    "0.7.2-beta"
+  ],
+  "kind": "feature",
+  "depends": [
+    "Game",
+    "Vendors"
+  ],
+  "leagues": "all",
+  "enabled": true,
+  "nativeClient": {
+    "required": false,
+    "depends": [],
+    "sdkVersionRange": ">=1.2.3 <2.0.0",
+    "supportedBuilds": [
+      "3.29.3d",
+      "3.29.3c"
+    ],
+    "assembly": "shefs-qol.Client.dll",
+    "overlays": [],
+    "replaces": [
+      "Data/PassiveSkills.datc64",
+      "Data/VillageBalancePerLevelShared.datc64",
+      "Art/UIImages1.txt"
+    ],
+    "rawAccess": false,
+    "customOpcodes": [],
+    "gealBuiltins": [],
+    "customControls": [],
+    "contentRegistries": [],
+    "serverHalf": {
+      "id": "shefs-qol",
+      "minVersion": "1.0.0",
+      "supportsGracefulFallback": true,
+      "channelName": "shefs-qol"
+    }
+  }
+}

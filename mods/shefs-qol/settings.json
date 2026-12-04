@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "settings": {
+    "uniqueLevelRequirement": {
+      "type": "integer",
+      "default": 4,
+      "min": 1,
+      "max": 100,
+      "applies": "now",
+      "label": "Unique level requirement",
+      "description": "Character level required to equip Headhunter, chase uniques, and levelling uniques when enabled."
+    },
+    "headhunterLevel1": {
+      "type": "bool",
+      "default": true,
+      "applies": "now",
+      "label": "Headhunter level override",
+      "description": "Overrides Headhunter's (and Replica Headhunter's) character level requirement to the configured level (default 4)."
+    },
+    "chaseUniquesLevel1": {
+      "type": "bool",
+      "default": true,
+      "applies": "now",
+      "label": "Chase uniques level override",
+      "description": "Overrides the character level requirement of chase uniques (Mageblood, The Squire, Kalandra's Touch, Nimis, Original Sin, Progenesis, etc.) to the configured level (default 4)."
+    },
+    "levellingUniquesLevel1": {
+      "type": "bool",
+      "default": true,
+      "applies": "now",
+      "label": "Levelling uniques level override",
+      "description": "Overrides the character level requirement of popular levelling uniques (Seven-League Step, Goldrim, Astramentis, Praxis, Berek's rings, Quill Rain, etc.) to the configured level (default 4)."
+    },
+    "scionPassiveStart": {
+      "type": "bool",
+      "default": true,
+      "applies": "restart",
+      "label": "All classes start at Scion",
+      "description": "Moves every newly created character's passive skill tree starting point and character art to the Scion center start. Restart the client after changing."
+    },
+    "allClassVendorSupports": {
+      "type": "bool",
+      "default": true,
+      "applies": "now",
+      "label": "All-class support gems at vendors",
+      "description": "Adds every class's starter and quest-unlocked support gems to their corresponding Act 1-10 gem vendors."
+    },
+    "allClassVendorSkills": {
+      "type": "bool",
+      "default": true,
+      "applies": "now",
+      "label": "All-class skill gems at vendors",
+      "description": "Adds every class's starter and quest-unlocked active skill gems to their corresponding Act 1-10 gem vendors."
+    },
+    "cheapGoldRespec": {
+      "type": "bool",
+      "default": true,
+      "applies": "restart",
+      "label": "Cheaper gold passive respec",
+      "description": "Replaces the steep exponential level-based passive tree gold respec curve with a low, gently scaling (or flat) cost. Server charges update immediately; restart the client to update the displayed gold cost."
+    },
+    "goldRespecBaseCost": {
+      "type": "integer",
+      "default": 2,
+      "min": 0,
+      "max": 10000,
+      "applies": "restart",
+      "when": {
+        "cheapGoldRespec": true
+      },
+      "label": "Gold respec base cost",
+      "description": "Gold cost per passive node at level 1 (default 2; set to 0 with 0 per-level for free gold respecs)."
+    },
+    "goldRespecPerLevel": {
+      "type": "number",
+      "default": 0.5,
+      "min": 0,
+      "max": 100,
+      "step": 0.5,
+      "applies": "restart",
+      "when": {
+        "cheapGoldRespec": true
+      },
+      "label": "Gold respec cost per level",
+      "description": "Extra gold per passive node for each character level above 1 (default 0.5, i.e. 51 gold/node at level 100 instead of 29,119; set to 0 for a completely flat cost at all levels)."
+    },
+    "cheapGoldGamble": {
+      "type": "bool",
+      "default": true,
+      "applies": "now",
+      "label": "Cheaper gold gambling (vendors & Faustus)",
+      "description": "Replaces the steep exponential level-based Black Market / vendor gambling prices (and removes the high-level alt price hike) with a low, gently scaling or flat gold cost. Reopen the gamble window to refresh prices."
+    },
+    "goldGambleBaseCost": {
+      "type": "integer",
+      "default": 10,
+      "min": 1,
+      "max": 10000,
+      "applies": "now",
+      "when": {
+        "cheapGoldGamble": true
+      },
+      "label": "Gold gamble base cost",
+      "description": "Gold cost per gambled item at level 1 (default 10)."
+    },
+    "goldGamblePerLevel": {
+      "type": "number",
+      "default": 2,
+      "min": 0,
+      "max": 500,
+      "step": 1,
+      "applies": "now",
+      "when": {
+        "cheapGoldGamble": true
+      },
+      "label": "Gold gamble cost per level",
+      "description": "Extra gold per gambled item for each character level above 1 (default 2, i.e. 174g at level 83 instead of 1,945-6,054g; set to 0 for a completely flat cost at all levels)."
+    }
+  }
+}
